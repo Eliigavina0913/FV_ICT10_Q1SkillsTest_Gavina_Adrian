@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1">
+    <title>Food Ordering Ssytem</title>
+     <link rel="icon" href="https://htmlcolorcodes.com/assets/images/colors/light-brown-color-solid-background-1920x1080.png" type="image/x-icon">
+    <link rel="stylesheet" href="https://pyscript.net/releases/2025.8.1/core.css">
+    <script type="module" src="https://pyscript.net/releases/2025.8.1/core.js"></script>
+
+    <style>
+        body {
+    background-color: whitesmoke;
+    background-image: url("https://www.shutterstock.com/image-vector/pastry-sweet-bakery-seamless-pattern-600nw-2143884193.jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+      
+
+         nav {
+            background-color: burlywood;
+        }
+
+
+         .navbar-nav .nav-link{
+            color: #8a6851;
+        }
+        
+     h1{color: white;}
+       
+     .flex-container {
+    display: flex;
+    background: burlywood }
+
+  </style>
+
+</head>
+<body>
+
+    <br>
+    <!--this is for the food ordering label-->
+    <div class="flex-container">
+ <h1 style="font-family: 'Courier New', Courier, monospace;">Food Ordering System</h1></body>
+    </div>
+
+<!--this is for the menu-->
+<h2>Menu:</h2>
+
+<input type="checkbox" id="food1" value="PasteSteak"><label for="food1">PasteSteak - ₱550</label><br>
+    <input type="checkbox" id="food2" value="PasteBalls"><label for="food2">PasteBalls - ₱400</label><br>
+    <input type="checkbox" id="food3" value="PasteGang"><label for="food3">PasteGang - ₱350</label><br>
+
+<!--this is for the customer details, I used a placeholder so that the customers know what to
+put on the boxes-->
+<h2>Customer Details:</h2>
+  	<br>
+  	<input type="text" placeholder="Name..." id="name">
+    <br><br>
+  	<input type="text" placeholder="Address..." id="address">
+    <br><br>
+  	<input type="text" placeholder="Contact Number..." id="number">
+    <br><br>
+  	<button id="order">Order</button>
+<!--this is where the order will show-->
+        <div id="output"></div>
+
+<!--this is to link html to python-->
+<py-script src="main.py"></py-script>
+
+<!--I used chatgpt and co pilot to make my code work-->
